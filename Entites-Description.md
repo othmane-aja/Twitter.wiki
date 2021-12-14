@@ -7,7 +7,7 @@
 * EMAIL type String 
 * Posts type set of posts
 
-## Entity POST
+## Entity TWEET
 * ID Type LONG 
 * CONTENT type STRING 
 * lISTOFHASHTAGS type set of hashtags
